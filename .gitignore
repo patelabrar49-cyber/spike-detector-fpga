@@ -1,0 +1,38 @@
+# ---- Vivado: generated, huge, rebuilt by vivado/create_project.tcl ----
+build/
+*.jou
+*.log
+*.str
+.Xil/
+*.bit
+
+# ---- Python: generated ----
+__pycache__/
+python/build/
+python/dist/
+*.exe
+*.spec
+
+# ---- Data: the Wave_Clus recordings are not ours to republish ----
+# (download link is in README.md)
+Simulator/
+*.mat
+
+# ---- Board captures (large, personal runs) ----
+logs/*.bin
+
+# ---- Simulation run folders ----
+sim/run/
+
+# ---- Prepared recordings (made by: py switch_dataset.py --prepare-all) ----
+data/sets/
+
+# ---- Generated from the Wave_Clus recordings (regenerate with make_dataset.py / train.py) ----
+rtl/generated/samples.mem
+sim/generated/expected_events.mem
+data/*.npz
+data/expected_events.csv
+data/train_report.json
+
+# ---- Local logs ----
+python/dash_log.txt

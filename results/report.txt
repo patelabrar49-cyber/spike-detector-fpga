@@ -1,0 +1,15 @@
+Single-channel spike detector - evaluation (Python golden model)
+recording            : C_Easy1_noise005.mat, test half (20 s), scored 39.3 s
+threshold            : C = 47 (chosen on the training half)
+ground-truth spikes  : 2245
+detections           : 2194
+sensitivity          : 97.1 %   (true spikes found)
+precision            : 99.4 %   (detections that are real spikes)
+false detections     : 14 (0.36 per second)
+F1                   : 0.982
+sensitivity / neuron : n1: 95.9 %, n2: 97.8 %, n3: 97.5 %
+overlapping spikes   : 88.3 % found (non-overlapping 99.9 %)
+classification       : 97.4 % correct (99.9 % on non-overlapping spikes)
+cluster -> neuron    : [1, 2, 3]
+spike rate           : 55.8 /s
+data rate            : raw 384 kb/s -> events 3.57 kb/s (99.07 % reduction)
